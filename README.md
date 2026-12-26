@@ -57,8 +57,7 @@ To publish, open the repository's Settings, then Pages. Under Build and
 deployment, select GitHub Actions as the source. Push the workflow to main or
 run "Publish dashboard to GitHub Pages" from the Actions tab.
 
-Once the deployment succeeds, open https://smokysin.github.io/aasis-business-analytics/
-
+Once the deployment succeeds, open (https://zymsin.github.io/aasis-business-analytics/)
 ## Implementation
 
 React manages navigation, reporting periods and search. Recharts renders the interactive charts, Lucide React supplies icons, and CSS handles responsive and print layouts. The fictional records and calculation helpers are in src/data.js.
